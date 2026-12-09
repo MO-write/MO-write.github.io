@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mo-write.github.io/sitemap.xml
